@@ -1,4 +1,4 @@
-# Welcome to the NetReset wiki!
+# Welcome to the Kids Reset wiki!
 
 ### This PowerShell script was made to combat the annoyances kids sneaking computer time.  It may have more use cases, feel free to tinker.
 
@@ -14,4 +14,4 @@ Create a scheduled task to automate the script (some manual setup required to al
 
 ## The script runs out of the box, 
 
-`Kid Reset.ps1` (RUN AS ADMIN/SYSTEM)
+`Kids Reset.ps1` (RUN AS ADMIN/SYSTEM)
